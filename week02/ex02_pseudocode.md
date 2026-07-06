@@ -1,5 +1,3 @@
-
-
 BEGIN
 
 INPUT score
@@ -12,7 +10,6 @@ END IF
 OUTPUT grade
 
 END
-
 
 
 
@@ -48,7 +45,6 @@ FOR i FROM 1 TO i <= M DO
 i = i + 1
 
 END FOR
-
 
 WHILE i <= N DO
 
